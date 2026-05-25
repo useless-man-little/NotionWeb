@@ -1,0 +1,6 @@
+{
+  "name": "极简笔记",
+  "description": "基于重骨架与高对比排版的高级单色极简笔记编辑器。支持侧轴快速检索、划词选取片段、大纲树自生成结构树，并支持服务器端搭载的 Gemini-3.5-Flash AI 全能写作排版与润色助手。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
